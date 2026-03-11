@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正在重定向……</title>
+    <!-- 当浏览器禁用 JavaScript 时，通过 meta refresh 实现跳转 -->
+    <noscript>
+        <meta http-equiv="refresh" content="0; url=https://www.haut.edu.cn/">
+    </noscript>
+</head>
+
+<body>
+    <!-- 重定向逻辑 -->
+    <script>
+        (function () {
+            var REDIRECT_URL = 'https://www.haut.edu.cn/';
+            if (window.location.href !== REDIRECT_URL) {
+                window.location.replace(REDIRECT_URL);
+            }
+        })();
+    </script>
+</body>
+
+</html>
