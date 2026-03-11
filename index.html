@@ -3,7 +3,6 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>正在重定向……</title>
     <!-- 当浏览器禁用 JavaScript 时，通过 meta refresh 实现跳转 -->
     <noscript>
@@ -12,10 +11,12 @@
 </head>
 
 <body>
+    <h1>正在重定向……</h1>
     <!-- 重定向逻辑 -->
     <script>
         (function () {
             var REDIRECT_URL = 'https://www.haut.edu.cn/';
+            // 如果已经在目标页面，不重复跳转（避免循环）
             if (window.location.href !== REDIRECT_URL) {
                 window.location.replace(REDIRECT_URL);
             }
